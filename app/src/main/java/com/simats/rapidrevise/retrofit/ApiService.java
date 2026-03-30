@@ -54,6 +54,7 @@ public interface ApiService {
     @POST("signup.php")
     Call<SignupResponse> signupUser(@Body SignupRequest signupRequest);
 
+    //Add login
     @POST("login.php")
     Call<LoginResponse> loginUser(@Body LoginRequest loginRequest);
 
