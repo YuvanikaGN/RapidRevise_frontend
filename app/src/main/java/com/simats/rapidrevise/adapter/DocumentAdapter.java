@@ -55,7 +55,7 @@ public class DocumentAdapter extends RecyclerView.Adapter<DocumentAdapter.ViewHo
         holder.tvFileName.setText(document.getFileName());
 
         // ✅ FULL URL (IMPORTANT)
-        String fileUrl = "http://10.252.163.232/rapidrevise/" + document.getDocumentPath();
+        String fileUrl = "http://192.168.0.4/rapidrevise/" + document.getDocumentPath();
 
         holder.itemView.setOnClickListener(v -> {
 

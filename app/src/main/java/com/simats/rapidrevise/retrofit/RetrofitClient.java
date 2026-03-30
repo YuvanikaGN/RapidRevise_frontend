@@ -12,7 +12,7 @@ public class RetrofitClient {
 
     private static Retrofit retrofit;
 
-    private static final String BASE_URL = "http://10.252.163.232/rapidrevise/";
+    private static final String BASE_URL = "http://192.168.0.4/rapidrevise/";
 
     public static Retrofit getInstance() {
 

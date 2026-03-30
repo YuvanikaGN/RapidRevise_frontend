@@ -57,7 +57,7 @@ public class ImageAdapter extends RecyclerView.Adapter<ImageAdapter.ViewHolder> 
 
         ImageMaterial image = imageList.get(position);
 
-        String fullUrl = "http://10.252.163.232/rapidrevise/" + image.getImage_path();
+        String fullUrl = "http://192.168.0.4/rapidrevise/" + image.getImage_path();
 
         Log.d("IMAGE_URL", fullUrl);
 
@@ -73,7 +73,7 @@ public class ImageAdapter extends RecyclerView.Adapter<ImageAdapter.ViewHolder> 
             ArrayList<String> imageUrls = new ArrayList<>();
 
             for (ImageMaterial img : imageList) {
-                imageUrls.add("http://10.252.163.232/rapidrevise/" + img.getImage_path());
+                imageUrls.add("http://192.168.0.4/rapidrevise/" + img.getImage_path());
             }
 
             Intent intent = new Intent(context, ImageViewerActivity.class);
